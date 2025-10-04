@@ -1,0 +1,31 @@
+class Method {
+    public void music()
+{
+    System.out.println("play music");
+}
+
+    public void playing()
+    {
+        System.out.println("chess");
+    }
+
+public String  getMepen(int cost)
+{
+
+   return "pen";
+}
+}
+public class Demo
+{
+
+    public static void main(String[] args) {
+        Method me = new Method();
+        me.music();
+        me.playing();
+        String str = me.getMepen(24);
+        System.out.println(str);
+    }
+}
+
+
+
